@@ -1,0 +1,585 @@
+<!DOCTYPE html><html lang="fr" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clairon Fitness Center — Salle de sport à Abomey-Calavi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FF5C00',
+        'whatsapp': '#25D366',
+        'on-whatsapp': '#0A1F12',
+        'dark-primary': '#FF6B1A',
+        'dark-on-primary': '#0F1012',
+        'dark-primary-container': '#3D1805',
+        'dark-on-primary-container': '#FFCBB0',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F1012',
+        'dark-surface': '#0F1012',
+        'dark-surface-container-low': '#16181D',
+        'dark-surface-container': '#1C1F26',
+        'dark-surface-container-high': '#252932',
+        'dark-surface-container-highest': '#2E333E',
+        'dark-on-surface': '#F4F5F7',
+        'dark-on-surface-variant': '#B4BAC5',
+        'dark-outline': '#6C7382',
+        'dark-outline-variant': '#2E333E',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-mobile': '48px',
+        'section-desktop': '72px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'stat': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'stat-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'stat-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '800' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. HEADER -->
+    <header class="sticky top-0 z-40 bg-dark-surface/95 border-b border-dark-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#hero" class="flex items-center gap-gutter-sm shrink-0">
+          <img src="data:image/jpeg;base64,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" alt="Logo Clairon Fitness" class="w-11 h-11 rounded-md object-cover border border-dark-outline-variant">
+          <span class="font-display text-title-lg uppercase tracking-wide text-dark-on-surface" data-design-text-token="title-lg">
+            Clairon <span class="text-dark-primary">Fitness</span>
+          </span>
+        </a>
+
+        <nav aria-label="Navigation principale" class="flex items-center gap-gutter-xl">
+          <a href="#programmes" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Programmes</a>
+          <a href="#abonnements" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Abonnements</a>
+          <a href="#coachs" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Coachs</a>
+          <a href="#localisation" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <a href="#abonnements" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary shrink-0">
+          <span data-design-text-token="label-lg">Je m&#39;inscris</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 2. HERO -->
+      <section id="hero" class="relative overflow-hidden bg-dark-surface-container-low border-b border-dark-outline-variant">
+        <div class="absolute inset-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjfX8MkliXGzl2M0MDm-2hWaoFkcNW4E-mwtj2OrSeyk8mGWTsc6EXFRxZQdOmHPiP3XlKRq3y1WwsUhjdUT26fQVAiiEd7UsOpI3fBteWThhHGv4IqiEhaoqnmQy42XY2m4GLNcDJfmur9nf201M7HxSm0oc6A5KRicIR_dLScNg6wo9kDZ8InfqrBG3uzc6sW0XNantj8mAbAC_g8h2qAHD716fak8YVZ2X9lp9i8zv1" alt="Athlètes s&#39;entraînant à Clairon Fitness Center à Calavi" class="w-full h-full object-cover object-center opacity-55">
+          <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/85 to-dark-surface/40"></div>
+        </div>
+
+        <div class="relative max-w-[1200px] mx-auto px-gutter-lg py-section-desktop">
+          <div class="max-w-2xl flex flex-col items-start gap-gutter-lg">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-primary-container text-dark-on-primary-container border border-dark-primary font-label text-label-sm uppercase tracking-wider tabular-nums">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">schedule</span>
+              <span data-design-text-token="label-sm">Ouvert 7j/7 de 7h à 22h</span>
+            </span>
+
+            <h1 class="font-display text-display-lg uppercase text-dark-on-surface text-balance" data-design-text-token="display-lg">
+              Votre objectif sportif est notre priorité
+            </h1>
+
+            <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              Salle super équipée aux meilleurs prix à Calavi, avec des coachs certifiés pour vous accompagner.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="https://wa.me/22995222228?text=Bonjour%20Clairon%20Fitness%2C%20je%20souhaite%20r%C3%A9server%20ma%20s%C3%A9ance%20d&#39;essai." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" class="shrink-0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                <span data-design-text-token="label-lg">Réserver ma séance d&#39;essai</span>
+              </a>
+
+              <a href="#abonnements" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                <span data-design-text-token="label-lg">Voir les abonnements</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CHIFFRES CLES -->
+      <section aria-label="Chiffres clés" class="bg-dark-surface-container-low border-b border-dark-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg py-gutter-xl">
+          <div class="grid grid-cols-4 gap-gutter-lg">
+            <div class="bg-dark-surface-container rounded-lg border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-stat text-stat-lg text-dark-primary tabular-nums" data-design-text-token="stat-lg">7j/7</span>
+              <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Ouvert tous les jours</span>
+            </div>
+            <div class="bg-dark-surface-container rounded-lg border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-stat text-stat-lg text-dark-primary tabular-nums" data-design-text-token="stat-lg">7h–22h</span>
+              <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Amplitude horaire continue</span>
+            </div>
+            <div class="bg-dark-surface-container rounded-lg border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-stat text-stat-lg text-dark-on-surface" data-design-text-token="stat-lg">Certifiés</span>
+              <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Coachs diplômés sur place</span>
+            </div>
+            <div class="bg-dark-surface-container rounded-lg border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-stat text-stat-lg text-dark-primary tabular-nums" data-design-text-token="stat-lg">+2 000</span>
+              <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Abonnés sur Instagram</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. NOS PROGRAMMES -->
+      <section id="programmes" class="max-w-[1200px] mx-auto px-gutter-lg py-section-desktop">
+        <div class="flex items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg uppercase text-dark-on-surface" data-design-text-token="headline-lg">Nos programmes</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Des entraînements adaptés à votre niveau, que vous cherchiez la prise de masse, la perte de poids ou la remise en forme.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-lg items-stretch">
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-dark-surface-container rounded-lg border border-dark-outline-variant overflow-hidden flex flex-col h-full transition-colors duration-state-change hover:border-dark-primary">
+            <div class="relative aspect-[4/3] overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3ZokhbRXHhj2uOyxap9QZULVjD_rjxUE1N63RasYO1_IFP9FrK-uJq6etOHqxPlpG0Qzt4yiI0eCi8FsB_AuIamwzh5pJSB_13O-fNMSWPAxIkzU1eUGw1nTnAWc6qPqlrpcRGTOHRjePf3ud_rd56Et-70nXQqxcoa04ttM5w3HC-DJSi2RdnQeMX9ZKL_Z-VzcFZryf5Zw_LmpoyCmUcXsGWLoaVEuTJ_4cFmahs1caTGrZxy7WIRAP" alt="Musculation à Clairon Fitness" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.03]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <h3 class="font-title text-title-lg text-dark-on-surface uppercase" data-design-text-token="title-lg">Musculation</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Plateau complet de charges libres, bancs olympiques et machines guidées pour sculpter votre physique.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-dark-surface-container rounded-lg border border-dark-outline-variant overflow-hidden flex flex-col h-full transition-colors duration-state-change hover:border-dark-primary">
+            <div class="relative aspect-[4/3] overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9ou0AI54H3hoC1Ch9kgN9XbE-ca0uovxiLZHvCdzIpgNyWeZkhiITHBuFJ9FudeFLtf2MvztW7kkhjFf5qKaKu3Qlo9TLs9hTbON767FF0-UHK8bFt68FrWbHRfcZRcB3AX38QyQ6EeXdBb6BQKSrgKvqCJqo9mnlH6JEdt8g1MJPPsK36Hf0Z-MG-Cs3-5ejSnfk0IGmizpzJuTXFENMnHb4dRNl6dbTs_nzaBYDu8FAD8Jg" alt="Cardio et perte de poids" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.03]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <h3 class="font-title text-title-lg text-dark-on-surface uppercase" data-design-text-token="title-lg">Cardio &amp; perte de poids</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Tapis de course, vélos, cordes ondulatoires et circuits brûle-graisses pour booster votre endurance.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-dark-surface-container rounded-lg border border-dark-outline-variant overflow-hidden flex flex-col h-full transition-colors duration-state-change hover:border-dark-primary">
+            <div class="relative aspect-[4/3] overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBM1QEln6nViZIzAsWtFFONVesTU_Lzmcim0zZVEWiy0-6Fw0BIvWnd8C7IUsLUIyxHcQkUa0ffaIcSLFaY9AbDLo9j4SrebH8pUKslr14tpRUWa-gzSbrXFHSPCsnpW7In48AKiw-eemnuBpee0Edf-JWOMEQ08nFqq7D9yQZM1UfwaVAcDvAakty7qN4nutjJmvn1pEam8NZCcrqGdztqgan-ArR-nqY7CdA-GcCaH27BNVFjPHhFfA" alt="Cours collectifs et training" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.03]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <h3 class="font-title text-title-lg text-dark-on-surface uppercase" data-design-text-token="title-lg">Cours collectifs / Training</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Séances en groupe rythmées pour rester motivé et se dépasser dans une ambiance conviviale.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-dark-surface-container rounded-lg border border-dark-outline-variant overflow-hidden flex flex-col h-full transition-colors duration-state-change hover:border-dark-primary">
+            <div class="relative aspect-[4/3] overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNmQUCURQrIeW2ujip3TD3kGJxzFhQO2gS99amSH9QLTKv-3kdJ2SBBNz6UKsE7zBmlybgn2jHpCvka5AWhjjwTt2hiQdfEIsR-PykyjEETsz-2xPdQQNUUzFw2MiUFsk5ZaLmZdxeYyAbPAkL2d-CNBCJWTXONU5KKYEXW0LZZodKREIsUVzcMUhoISx6ga4Knr88GE5yDJmpZc0Wj_w_VHuFANb2pkyFI7-hf1qanNvWT7A4zjHB" alt="Coaching personnalisé" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.03]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <h3 class="font-title text-title-lg text-dark-on-surface uppercase" data-design-text-token="title-lg">Coaching personnalisé</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Programme sur mesure et suivi technique individuel avec un coach certifié à chaque séance.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. ABONNEMENTS -->
+      <section id="abonnements" class="bg-dark-surface-container-low border-y border-dark-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg py-section-desktop">
+          <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+            <h2 class="font-headline text-headline-lg uppercase text-dark-on-surface" data-design-text-token="headline-lg">Nos abonnements</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Des formules souples aux meilleurs prix à Calavi, sans engagement caché.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Formule 1 : Séance -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-dark-surface-container rounded-xl border border-dark-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md uppercase text-dark-on-surface" data-design-text-token="headline-md">Séance</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-balance" data-design-text-token="body-md">Idéal pour tester la salle ou s&#39;entraîner à la carte.</p>
+                </header>
+                <p class="font-title text-title-lg text-dark-primary tabular-nums" data-design-text-token="title-lg">Tarifs à confirmer</p>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-dark-on-surface-variant">
+                    <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Accès complet au plateau musculation</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-dark-on-surface-variant">
+                    <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Zone cardio &amp; vestiaires inclus</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <a href="https://wa.me/22995222228?text=Bonjour%2C%20je%20souhaite%20conna%C3%AEtre%20le%20tarif%20de%20la%20s%C3%A9ance." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg hover:bg-dark-surface-container-highest transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Demander le tarif</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Formule 2 : Mensuel (Mise en avant) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-dark-surface-container-high rounded-xl border-2 border-dark-primary p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-headline-md uppercase text-dark-on-surface" data-design-text-token="headline-md">Mensuel</h3>
+                    <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-primary-container text-dark-on-primary-container border border-dark-primary font-label text-label-sm uppercase" data-design-text-token="label-sm">Recommandé</span>
+                  </div>
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">La formule préférée de nos adhérents à Calavi.</p>
+                </header>
+                <p class="font-title text-title-lg text-dark-primary tabular-nums" data-design-text-token="title-lg">Tarifs à confirmer</p>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Accès illimité 7j/7 de 7h à 22h</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Cours collectifs &amp; bilan initial inclus</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-dark-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Conseils des coachs certifiés</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <a href="https://wa.me/22995222228?text=Bonjour%2C%20je%20m&#39;inscris%20pour%20l&#39;abonnement%20Mensuel." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg hover:scale-[1.02] transition-transform duration-state-change">
+                  <span data-design-text-token="label-lg">Je m&#39;inscris</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Formule 3 : Trimestriel -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-dark-surface-container rounded-xl border border-dark-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md uppercase text-dark-on-surface" data-design-text-token="headline-md">Trimestriel</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">3 mois pour ancrer votre routine et voir des résultats.</p>
+                </header>
+                <p class="font-title text-title-lg text-dark-primary tabular-nums" data-design-text-token="title-lg">Tarifs à confirmer</p>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-dark-on-surface-variant">
+                    <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Accès illimité 7j/7 pendant 90 jours</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-sm font-body text-body-md text-dark-on-surface-variant">
+                    <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md">Suivi de progression mensuel</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <a href="https://wa.me/22995222228?text=Bonjour%2C%20je%20souhaite%20conna%C3%AEtre%20le%20tarif%20Trimestriel." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg hover:bg-dark-surface-container-highest transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Demander le tarif</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. NOS COACHS -->
+      <section id="coachs" class="max-w-[1200px] mx-auto px-gutter-lg py-section-desktop">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+          <h2 class="font-headline text-headline-lg uppercase text-dark-on-surface" data-design-text-token="headline-lg">Nos coachs</h2>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+            Une équipe de coachs certifiés, présents sur le plateau pour corriger vos mouvements et vous motiver.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container rounded-lg border border-dark-outline-variant overflow-hidden flex flex-col h-full">
+            <div class="aspect-[3/4] overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbE87az-hj25rU2GIZ5SQDUEdiGAUrrHdIGfa4uhgKJSrIIKTlKBtLvlFCbM23EJ5bl8BCD00mGasbwj-4xO9-R0jAqDkpSc8iAYZyJBcR26m3qjHvioLSpl9mp59-y1sE5helEhSpe6m1wTcZQbu89Ea1DHsHjq-ljdpwKN5CQFJ2fO8JYvMRjzJeGhE9Zu3VZjwy_5e7i8Jj9IHxWfENjW_3gm4_Fzq-FE2OhK7a-20" alt="Coach Rodrigue D." class="w-full h-full object-cover object-top">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-dark-on-surface uppercase" data-design-text-token="title-lg">Rodrigue Dossou</h3>
+              <p class="font-label text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Force &amp; Hypertrophie</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container rounded-lg border border-dark-outline-variant overflow-hidden flex flex-col h-full">
+            <div class="aspect-[3/4] overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCisVK7IgKE0oJcosWvhe_jIKdjhZBKtK_poNRlx3qTc9Wg8DTvb7-3ldPmocMHWoeXiZx-Oa1i9EUYeycGxN4UivPk335USAtqWq5HUSycKC2z1r88jM84NJwf4j0fXxnpwpzIRPetbjfmRLRy56p16R2f3uwdGcaUlR1_0JrSCT9NaU2R0wjK78OZxD-TJpUqf-i-XpYeiDj8oNQcCGxS2oZBeNbl2RC5ygJMydWQZeM" alt="Coach Nadia K." class="w-full h-full object-cover object-top">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-dark-on-surface uppercase" data-design-text-token="title-lg">Nadia Kouassi</h3>
+              <p class="font-label text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Cardio &amp; Perte de poids</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container rounded-lg border border-dark-outline-variant overflow-hidden flex flex-col h-full">
+            <div class="aspect-[3/4] overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzaw74yrU57mVGXCfcVKPzMG2WvXnv5nf-n90yYSjgDAtRpF5ZgGnSUayzANcicguZFn-wCK2njjPoJ0gcAWLcT1AifQjWz8yyYLZ-HiS3walIjTVsshwXBz70aHdo4qdvaup2D8CTv2Pl3gSi6qo34ujn4bGdqwXaSjsMjYeKAnu72x3_N1vEXsL8IyP5idQUk-WH9w7s441VZHIMhZqtZElKQ6Uci_6P-OQMOCJ16Q" alt="Coach Brice A." class="w-full h-full object-cover object-top">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-dark-on-surface uppercase" data-design-text-token="title-lg">Brice Agossou</h3>
+              <p class="font-label text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Training &amp; Préparation physique</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. TRANSFORMATIONS / TEMOIGNAGES -->
+      <section class="bg-dark-surface-container-low border-y border-dark-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg py-section-desktop">
+          <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+            <h2 class="font-headline text-headline-lg uppercase text-dark-on-surface" data-design-text-token="headline-lg">Ils s&#39;entraînent ici</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Des résultats réels obtenus par nos adhérents à Abomey-Calavi.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-dark-surface-container rounded-lg border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-dark-primary uppercase tabular-nums" data-design-text-token="label-sm">-11 kg en 4 mois</span>
+                <p class="font-body text-body-md text-dark-on-surface text-pretty" data-design-text-token="body-md">
+                  « Les cours collectifs du soir m&#39;ont redonné l&#39;envie de bouger après le boulot. Les coachs suivent vraiment chacun de nous. »
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Adjoua M.</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Calavi Tankpè</span>
+              </div>
+            </article>
+
+            <article class="bg-dark-surface-container rounded-lg border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-dark-primary uppercase tabular-nums" data-design-text-token="label-sm">+6 kg de masse</span>
+                <p class="font-body text-body-md text-dark-on-surface text-pretty" data-design-text-token="body-md">
+                  « Le matériel est propre, complet et les horaires jusqu&#39;à 22h sont parfaits quand je rentre de Cotonou. »
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Kodjo S.</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Arconville</span>
+              </div>
+            </article>
+
+            <article class="bg-dark-surface-container rounded-lg border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Remise en forme</span>
+                <p class="font-body text-body-md text-dark-on-surface text-pretty" data-design-text-token="body-md">
+                  « Ambiance sérieuse mais chaleureuse. Je suis venu pour une séance d&#39;essai via Instagram et je suis resté. »
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Ulrich T.</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Akassato</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. GALERIE -->
+      <section class="max-w-[1200px] mx-auto px-gutter-lg py-section-desktop">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+          <h2 class="font-headline text-headline-lg uppercase text-dark-on-surface" data-design-text-token="headline-lg">La salle en images</h2>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+            Découvrez nos espaces de musculation, cardio et training fonctionnel à Abomey-Calavi.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-md">
+          <div class="aspect-[4/3] rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_b-5DgbbmXPzIEOKHCiSj5oiT2PYCFsWnxWRumybq05vRC4DmIpqI0lKt3SBCFt4nc_ciPXvAyQ5p1yDTo0pCQRwhrghZ11i4_Og98psQDbfaXBiYyFFf0NFcoRZAA_1JToKa66mB76nJJ6Ue7flfd90TTR8b60KjINneeAxp14diPBLpqAcYftvkZHVEq9toLGWws32GZSsAKsn3pqIXqkhXHIJ6VwAyX3r343I2LbjQ8A" alt="Plateau de musculation Clairon Fitness" class="w-full h-full object-cover">
+          </div>
+          <div class="aspect-[4/3] rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUCYR3LwDHR3W5e0at40arukqwnYlKSey7lLWa3ITv9hjQbY6J2YlM6PkUr9tiXZ7qYh7KPUtE-EwHiahA6zC2qL3jOFyxtzOkYZgeCp-Vt_oxpKR06YLFY27TyBzLlzASJdKn8-mkhlcocJNEkTmTvUXSG7Sv4EaB24_WZP6W0Flp2fK02RO9O6-9ShkctN-tyjkR9u48YIu0QOEJH_IL1mUsA5cQ3N_vBtq6AncME-_u" alt="Espace cardio tapis et vélos" class="w-full h-full object-cover">
+          </div>
+          <div class="aspect-[4/3] rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrARKgnf1GOC3lHSJWUEDpD5mt9-q01RjaBm6TSsTXHO15Wcr1YgP99N37AYpBDVpjazyVd0HKqmVZssJdo6FhNDLE34pPCA0prEQQiq-gPetSxV7l-TK2pfGaOAOXv1gm7TDnhLXxfAS9o202n8gpmClfTrz6DlF-b4Mm1rkJNP6d42D1l96bjInLwPgpEJbO_HH3plxF6eOz7lOuccsrI1H2ng_1Qm4LKznZ2jMJxzJKxq4w" alt="Entraînement en binôme" class="w-full h-full object-cover">
+          </div>
+          <div class="aspect-[4/3] rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNWYVW8vdZ2GSDtFlnn1ldM4lvtqkDtxVzXJx-sKBTVUybYyvSaOr7DOWRI_8DESD2PWnesbaQz-G0FbUhM19dbdO53_PYTHZ4QpaOYDCZMd22ZV8jn8Zz0zc3SZEu8L93W8CEkkcgxqnNXqhxzoKWKrINIEUbWQbyLaOys7QhWDRWYAFSs4A8MjGpPhvU4-qXGvdgQ49P8v6a_W2UeHc15hkw8HeG5QSD3kY1biEvgetm8A" alt="Zone training fonctionnel" class="w-full h-full object-cover">
+          </div>
+          <div class="aspect-[4/3] rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCSL7jLAqIOjgAZPtdiwiLnB_u6cR1PxiE4zpp42elkQmO89yz3sI14h3EY2NN1g7XICGl_GX7tznXYT2pAwuspJU0Lsg_tKAve0-DNu3Rxs7cbkeWMqLCHAUKH4nC6RNn7kzGM2Qk3US9lPErGcED7z3oP2qgwfBM3aFvJ1ztwL1LY51VwyoSKDjDNUNHeZoX1QjBVarlNmpTSYip2UpOLE3aq9qAJ40qWVMZTqsxmMjFzuA" alt="Barres olympiques et disques" class="w-full h-full object-cover">
+          </div>
+          <div class="aspect-[4/3] rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8E7DXf7opjiWQU-sAIxcc1GdfVHI894v_UR0UYxQ7AwnqIZmwnxghvMBnc4m8EKaxwnertPPCtyfwNfWRBtxeyRWehjDUlw6WGLGLfJ1MqymzYDzIo0VJ8WBeAafQO7VwwtABONMijhUIdv0Sbwn2o1JZsN6KlqZ0SnSz1npJTbe9IeXVxOYCTuCRctVrX-ojVf-YBL39Lm61zhm3fvyzKAJwhfudlbrC8MtLf1KLBZ-_Xw" alt="Communauté Clairon Fitness" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. LOCALISATION -->
+      <section id="localisation" class="bg-dark-surface-container-low border-y border-dark-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg py-section-desktop">
+          <div class="grid grid-cols-12 gap-gutter-xl items-center">
+            <div class="col-span-5 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h2 class="font-headline text-headline-lg uppercase text-dark-on-surface" data-design-text-token="headline-lg">Nous trouver à Calavi</h2>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  À Calavi, en allant vers Akassato : von de la station JNP, juste après la grande clôture des Témoins de Jéhovah, 2 von avant Erevan Calavi.
+                </p>
+              </div>
+
+              <div class="bg-dark-surface-container rounded-lg border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[20px] text-dark-primary mt-0.5" aria-hidden="true">schedule</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Horaires d&#39;ouverture</span>
+                    <span class="font-body text-body-md text-dark-on-surface-variant tabular-nums" data-design-text-token="body-md">Lundi – Dimanche : 7h – 22h</span>
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[20px] text-dark-primary mt-0.5" aria-hidden="true">call</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Téléphone &amp; WhatsApp</span>
+                    <span class="font-body text-body-md text-dark-on-surface-variant tabular-nums" data-design-text-token="body-md">+229 95 22 22 28</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-7">
+              <div class="bg-dark-surface-container rounded-xl border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span class="font-title text-title-lg text-dark-on-surface uppercase" data-design-text-token="title-lg">Repères d&#39;accès — Axe Calavi → Akassato</span>
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm uppercase" data-design-text-token="label-sm">Abomey-Calavi</span>
+                </div>
+                <div class="grid grid-cols-3 gap-gutter-md">
+                  <div class="bg-dark-surface-container-high rounded-md p-gutter-md border border-dark-outline-variant flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Repère 1</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Station JNP (en allant vers Akassato)</span>
+                  </div>
+                  <div class="bg-dark-surface-container-high rounded-md p-gutter-md border border-dark-outline-variant flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Repère 2</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Clôture Témoins de Jéhovah</span>
+                  </div>
+                  <div class="bg-dark-primary-container rounded-md p-gutter-md border border-dark-primary flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-dark-on-primary-container uppercase" data-design-text-token="label-sm">Arrivée</span>
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Clairon Fitness (2 von avant Erevan)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. CTA FINAL -->
+      <section class="max-w-[1200px] mx-auto px-gutter-lg py-section-desktop">
+        <div class="bg-dark-surface-container-high rounded-xl border border-dark-primary p-gutter-xl flex items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-xl">
+            <h2 class="font-headline text-headline-lg uppercase text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              Votre première séance commence ici
+            </h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+              Passez nous voir à Calavi ou réservez directement votre essai avec nos coachs sur WhatsApp.
+            </p>
+          </div>
+          <a href="https://wa.me/22995222228?text=Bonjour%20Clairon%20Fitness%2C%20je%20souhaite%20r%C3%A9server%20ma%20premi%C3%A8re%20s%C3%A9ance." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change hover:scale-[1.02] shrink-0 tabular-nums">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" class="shrink-0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span data-design-text-token="label-lg">Écrivez-nous au 95 22 22 28</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- 11. FOOTER -->
+    <footer class="bg-dark-surface-container-low border-t border-dark-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg py-gutter-xl flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="data:image/jpeg;base64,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" alt="Logo Clairon Fitness" class="w-10 h-10 rounded-md object-cover border border-dark-outline-variant">
+          <div class="flex flex-col">
+            <span class="font-display text-title-lg uppercase text-dark-on-surface" data-design-text-token="title-lg">Clairon Fitness Center</span>
+            <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Abomey-Calavi, Bénin</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Réseaux sociaux</span>
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Instagram · Facebook · TikTok : @claironfitness</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Téléphone</span>
+            <span class="font-body text-body-md text-dark-on-surface tabular-nums" data-design-text-token="body-md">95 22 22 28</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Horaires</span>
+            <span class="font-body text-body-md text-dark-on-surface tabular-nums" data-design-text-token="body-md">7j/7 · 7h – 22h</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- BOUTON WHATSAPP FLOTTANT -->
+    <a href="https://wa.me/22995222228" target="_blank" rel="noopener noreferrer" aria-label="Contacter Clairon Fitness sur WhatsApp" class="fixed bottom-gutter-lg right-gutter-lg z-50 inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg border border-dark-surface transition-transform duration-state-change hover:scale-[1.04]">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" class="shrink-0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span data-design-text-token="label-lg">WhatsApp</span>
+    </a>
+
+  </div>
+
+
+</body></html>
